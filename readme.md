@@ -1,0 +1,1 @@
+Downloads all card images by set from scryfall

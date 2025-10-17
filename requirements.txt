@@ -1,0 +1,3 @@
+scrython
+tqdm
+requests
